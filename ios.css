@@ -28,9 +28,11 @@ body {
 }
 
 .header__avatar {
-  border-radius: 50%;
-  width: 80px;
-  height: 80px;
+  border-radius: 0;
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .header__title {
@@ -43,10 +45,18 @@ body {
 }
 
 .header__subtitle {
-  color: #7d7d7f;
+  color: #35353a;
   font-weight: 400;
   font-size: 14px;
   line-height: 1.4;
+  margin: 0;
+}
+
+.header__description {
+  font-size: 13px;
+  line-height: 1.4;
+  color: #595964;
+  font-style: italic;
   margin: 0;
 }
 
@@ -217,5 +227,36 @@ body {
 
   .button-link {
     width: 100%;
+  }
+}
+
+.side-image {
+  position: fixed;
+  top: 50%;
+  width: 250px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.side-image--left {
+  right: calc(50% + 250px);
+}
+
+.side-image--right {
+  left: calc(50% + 250px);
+}
+
+@media (max-width: 1000px) {
+  .side-image--right {
+    display: none;
+  }
+
+  .side-image--left {
+    display: block;
+    position: static;
+    transform: none;
+    width: 220px;
+    max-width: 100%;
+    margin: 20px auto;
   }
 }

@@ -1,6 +1,6 @@
 const avatar = document.querySelector('.header__avatar');
 
-const cats = ['🐱', '😺', '😸', '😹', '😻', '😼', '😽', '🙀'];
+const bugs = ['🐞'];
 
 avatar.addEventListener('dblclick', function () {
   const rect = avatar.getBoundingClientRect();
@@ -12,8 +12,8 @@ avatar.addEventListener('dblclick', function () {
     const kitten = document.createElement('div');
 
     kitten.classList.add('kitten');
-    kitten.textContent = cats[Math.floor(Math.random() * cats.length)];
-
+    kitten.textContent = bugs[Math.floor(Math.random() * bugs.length)];
+    
     const angle = Math.random() * Math.PI * 2;
     const distance = 120 + Math.random() * 400;
 
